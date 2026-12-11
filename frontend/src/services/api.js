@@ -3,7 +3,7 @@ import axios from "axios";
 
 const API = axios.create({
   baseURL: import.meta.env.PROD
-    ? "https://job-sheild-ai-yd92.onrender.com"
+    ? "https://job-sheild-ai-2.onrender.com"
     : "http://127.0.0.1:8000",
 });
 
